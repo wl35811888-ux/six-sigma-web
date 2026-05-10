@@ -1,0 +1,901 @@
+[
+  {
+    "id": "dmaic-001",
+    "type": "single",
+    "stem": "DMAIC 中最适合明确项目范围、客户需求和业务问题的是哪个阶段？",
+    "options": [
+      "Define",
+      "Measure",
+      "Improve",
+      "Control"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Define 阶段用于明确客户、问题、范围、目标、团队和业务影响。",
+    "knowledgePoint": "DMAIC 概述",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "dmaic-002",
+    "type": "single",
+    "stem": "在 DMAIC 项目中，确认当前过程基线和测量系统可靠性主要属于哪个阶段？",
+    "options": [
+      "Define",
+      "Measure",
+      "Analyze",
+      "Control"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Measure 阶段关注数据收集计划、测量系统分析、当前绩效和过程能力基线。",
+    "knowledgePoint": "DMAIC 概述",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "dmaic-003",
+    "type": "multiple",
+    "stem": "以下哪些活动通常属于 Control 阶段？",
+    "options": [
+      "建立控制计划",
+      "定义异常反应计划",
+      "将改善方案标准化",
+      "首次识别客户 CTQ"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Control 阶段关注监控、反应、标准化和移交。识别 CTQ 通常属于 Define 阶段。",
+    "knowledgePoint": "DMAIC 概述",
+    "difficulty": "medium",
+    "stage": "Control"
+  },
+  {
+    "id": "dmaic-004",
+    "type": "true_false",
+    "stem": "DMAIC 的 Analyze 阶段主要目标是用数据验证关键原因，而不是只列出可能原因。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Analyze 阶段需要把潜在原因转化为可验证假设，并用数据确认关键 X。",
+    "knowledgePoint": "DMAIC 概述",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "dmaic-005",
+    "type": "single",
+    "stem": "某项目团队还没有确认测量系统是否可靠，就直接进行 Cpk 分析。这个做法最大的问题是什么？",
+    "options": [
+      "Cpk 只能在 Control 阶段使用",
+      "测量误差可能导致能力判断失真",
+      "Cpk 不适用于制造业",
+      "必须先完成 FMEA 才能计算 Cpk"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "若测量系统不可靠，过程数据会被测量误差污染，能力分析结果可能不可信。",
+    "knowledgePoint": "DMAIC 概述",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "voc-ctq-001",
+    "type": "single",
+    "stem": "客户说“这个零件装配起来太费力”，最合适的 CTQ 表达是？",
+    "options": [
+      "客户满意度较低",
+      "装配力不超过 120 N",
+      "操作员需要更认真",
+      "供应商质量不好"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "CTQ 应把客户声音转化为可测量的质量特性，装配力和限值符合这一要求。",
+    "knowledgePoint": "VOC/CTQ",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "voc-ctq-002",
+    "type": "multiple",
+    "stem": "以下哪些来源可以作为 VOC 输入？",
+    "options": [
+      "客户投诉",
+      "售后退货记录",
+      "下道工序反馈",
+      "项目经理个人猜测"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "VOC 可以来自外部和内部客户反馈。未经验证的个人猜测不能直接当作客户声音。",
+    "knowledgePoint": "VOC/CTQ",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "voc-ctq-003",
+    "type": "true_false",
+    "stem": "CTQ 应尽量包含明确的单位、规格或评价标准。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "可测量是 CTQ 的关键特征，否则无法用于目标设定和绩效判断。",
+    "knowledgePoint": "VOC/CTQ",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "voc-ctq-004",
+    "type": "single",
+    "stem": "以下哪项最像 VOC，而不是 CTQ？",
+    "options": [
+      "交付准时率不低于 98%",
+      "孔径 12.00 ± 0.02 mm",
+      "客户抱怨包装容易破损",
+      "响应时间小于 2 小时"
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "客户抱怨是原始客户声音，尚未转化为可测量要求。",
+    "knowledgePoint": "VOC/CTQ",
+    "difficulty": "medium",
+    "stage": "Define"
+  },
+  {
+    "id": "voc-ctq-005",
+    "type": "single",
+    "stem": "把 VOC 转化为 CTQ 的主要目的是什么？",
+    "options": [
+      "让项目目标可测量、可验证",
+      "减少项目成员数量",
+      "替代测量系统分析",
+      "避免收集过程数据"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "CTQ 将客户需求转为可量化指标，使后续测量、分析和控制有明确对象。",
+    "knowledgePoint": "VOC/CTQ",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "sipoc-001",
+    "type": "single",
+    "stem": "SIPOC 中的 O 代表什么？",
+    "options": [
+      "Operator",
+      "Output",
+      "Opportunity",
+      "Observation"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "SIPOC 分别代表 Supplier、Input、Process、Output、Customer。",
+    "knowledgePoint": "SIPOC",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "sipoc-002",
+    "type": "single",
+    "stem": "SIPOC 最常用于 DMAIC 的哪个阶段？",
+    "options": [
+      "Define",
+      "Measure",
+      "Improve",
+      "Control"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "SIPOC 是 Define 阶段常用的高层级过程边界工具。",
+    "knowledgePoint": "SIPOC",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "sipoc-003",
+    "type": "multiple",
+    "stem": "建立 SIPOC 时，以下哪些做法是合理的？",
+    "options": [
+      "先从高层级过程步骤开始",
+      "识别主要输入和输出",
+      "包含内部客户",
+      "列出每个作业动作的秒级标准工时"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "SIPOC 是高层级工具，不适合展开到秒级动作标准。",
+    "knowledgePoint": "SIPOC",
+    "difficulty": "medium",
+    "stage": "Define"
+  },
+  {
+    "id": "sipoc-004",
+    "type": "true_false",
+    "stem": "SIPOC 可以帮助项目团队避免范围蔓延。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "SIPOC 通过明确输入、输出、过程边界和客户，能帮助团队控制范围。",
+    "knowledgePoint": "SIPOC",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "sipoc-005",
+    "type": "single",
+    "stem": "在喷涂过程 SIPOC 中，“合格喷涂件”最可能属于哪一栏？",
+    "options": [
+      "Supplier",
+      "Input",
+      "Output",
+      "Customer"
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "合格喷涂件是过程交付的结果，应放在 Output。",
+    "knowledgePoint": "SIPOC",
+    "difficulty": "easy",
+    "stage": "Define"
+  },
+  {
+    "id": "pareto-001",
+    "type": "single",
+    "stem": "Pareto 图最适合用于什么场景？",
+    "options": [
+      "判断过程是否统计受控",
+      "识别主要缺陷类别和改善优先级",
+      "计算量具重复性",
+      "建立项目章程"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Pareto 图按贡献大小排序，帮助识别少数关键问题。",
+    "knowledgePoint": "Pareto 图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "pareto-002",
+    "type": "single",
+    "stem": "Pareto 图中柱形通常按照什么顺序排列？",
+    "options": [
+      "时间先后",
+      "频数或影响从大到小",
+      "字母顺序",
+      "随机顺序"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Pareto 图的核心是按贡献从大到小排序。",
+    "knowledgePoint": "Pareto 图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "pareto-003",
+    "type": "calculation",
+    "stem": "某周缺陷数为：划伤 40、漏装 30、错装 20、其他 10。划伤的占比是多少？",
+    "options": [
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "总缺陷数为 100，划伤 40，占比 40%。",
+    "knowledgePoint": "Pareto 图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "pareto-004",
+    "type": "true_false",
+    "stem": "Pareto 图可以直接证明某个缺陷类别的根因。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Pareto 图只能显示贡献大小和优先级，不能直接证明根因。",
+    "knowledgePoint": "Pareto 图",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  },
+  {
+    "id": "pareto-005",
+    "type": "multiple",
+    "stem": "使用 Pareto 图时，以下哪些注意事项是正确的？",
+    "options": [
+      "分类口径应一致",
+      "可按成本而不只是频数排序",
+      "应考虑累计百分比",
+      "必须只用于计量型数据"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pareto 可用于缺陷数、成本、停机时间等分类数据贡献分析，不限于计量型数据。",
+    "knowledgePoint": "Pareto 图",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  },
+  {
+    "id": "fishbone-001",
+    "type": "single",
+    "stem": "鱼骨图主要用于什么？",
+    "options": [
+      "计算过程能力",
+      "系统整理潜在原因",
+      "判断 p 值",
+      "随机抽样"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "鱼骨图用于围绕问题系统发散和分类潜在原因。",
+    "knowledgePoint": "鱼骨图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "fishbone-002",
+    "type": "multiple",
+    "stem": "制造业鱼骨图常见 6M 包括哪些？",
+    "options": [
+      "Man",
+      "Machine",
+      "Material",
+      "Measurement"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "6M 常包括人员、机器、材料、方法、测量和环境。",
+    "knowledgePoint": "鱼骨图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "fishbone-003",
+    "type": "single",
+    "stem": "在“焊点强度不足”的鱼骨图中，“焊接电流设置错误”最可能归入哪类？",
+    "options": [
+      "Material",
+      "Method",
+      "Customer",
+      "Output"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "参数设定和操作方法通常归入 Method。",
+    "knowledgePoint": "鱼骨图",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  },
+  {
+    "id": "fishbone-004",
+    "type": "true_false",
+    "stem": "鱼骨图列出的原因都可以直接当作已确认根因。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "鱼骨图列出的是潜在原因，仍需数据、实验或现场验证。",
+    "knowledgePoint": "鱼骨图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "fishbone-005",
+    "type": "single",
+    "stem": "鱼骨图的“鱼头”位置通常写什么？",
+    "options": [
+      "项目预算",
+      "待分析的问题或效果",
+      "所有改善措施",
+      "供应商清单"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "鱼头写待分析的问题或效果，鱼骨分支整理可能原因。",
+    "knowledgePoint": "鱼骨图",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "control-chart-001",
+    "type": "single",
+    "stem": "控制图的主要用途是什么？",
+    "options": [
+      "判断过程是否存在特殊原因变差",
+      "替代所有来料检验",
+      "计算客户满意度",
+      "编制项目章程"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "控制图用于监控过程稳定性并识别特殊原因信号。",
+    "knowledgePoint": "控制图基础",
+    "difficulty": "easy",
+    "stage": "Control"
+  },
+  {
+    "id": "control-chart-002",
+    "type": "single",
+    "stem": "控制限通常来源于什么？",
+    "options": [
+      "客户规格",
+      "过程数据的统计变差",
+      "年度预算",
+      "检验员经验"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "控制限基于过程自身变差计算，规格限来自客户或设计要求。",
+    "knowledgePoint": "控制图基础",
+    "difficulty": "easy",
+    "stage": "Control"
+  },
+  {
+    "id": "control-chart-003",
+    "type": "multiple",
+    "stem": "以下哪些属于常见控制图选择？",
+    "options": [
+      "Xbar-R 图",
+      "I-MR 图",
+      "p 图",
+      "鱼骨图"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Xbar-R、I-MR 和 p 图是控制图；鱼骨图是因果分析工具。",
+    "knowledgePoint": "控制图基础",
+    "difficulty": "medium",
+    "stage": "Control"
+  },
+  {
+    "id": "control-chart-004",
+    "type": "true_false",
+    "stem": "只要所有点都在规格限内，过程就一定处于统计控制状态。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "产品在规格内不代表过程稳定。控制状态要看控制图信号和过程变差模式。",
+    "knowledgePoint": "控制图基础",
+    "difficulty": "medium",
+    "stage": "Control"
+  },
+  {
+    "id": "control-chart-005",
+    "type": "single",
+    "stem": "对单件连续测量数据，通常优先考虑哪类控制图？",
+    "options": [
+      "I-MR 图",
+      "p 图",
+      "c 图",
+      "Pareto 图"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "单件连续数据常用 I-MR 图；p、c 图用于计数型数据。",
+    "knowledgePoint": "控制图基础",
+    "difficulty": "medium",
+    "stage": "Control"
+  },
+  {
+    "id": "capability-001",
+    "type": "calculation",
+    "stem": "某过程 USL=10.6，LSL=9.4，sigma=0.2，Cp 等于多少？",
+    "options": [
+      "0.67",
+      "1.00",
+      "1.33",
+      "2.00"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Cp=(USL-LSL)/(6*sigma)=1.2/(1.2)=1.00。",
+    "knowledgePoint": "Cp、Cpk、Pp、Ppk",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "capability-002",
+    "type": "single",
+    "stem": "Cp 与 Cpk 的关键区别是什么？",
+    "options": [
+      "Cp 考虑均值偏移，Cpk 不考虑",
+      "Cp 不考虑均值偏移，Cpk 考虑均值偏移",
+      "二者完全相同",
+      "Cpk 只能用于计数型数据"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Cp 只看规格宽度与过程变差，Cpk 还考虑过程中心相对规格限的位置。",
+    "knowledgePoint": "Cp、Cpk、Pp、Ppk",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "capability-003",
+    "type": "single",
+    "stem": "Pp/Ppk 通常更偏向反映什么？",
+    "options": [
+      "短期组内变差",
+      "长期总体过程性能",
+      "量具分辨率",
+      "客户投诉分类"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Pp/Ppk 通常使用总体标准差，更反映长期过程性能。",
+    "knowledgePoint": "Cp、Cpk、Pp、Ppk",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "capability-004",
+    "type": "true_false",
+    "stem": "如果过程明显不稳定，能力指数仍然可以被机械计算，但解释风险很高。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "能力指数的有效解释通常假设过程稳定；不稳定过程的能力结论容易误导。",
+    "knowledgePoint": "Cp、Cpk、Pp、Ppk",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "capability-005",
+    "type": "calculation",
+    "stem": "某过程 USL=50，LSL=44，均值=47，sigma=1。Cpk 等于多少？",
+    "options": [
+      "0.50",
+      "1.00",
+      "1.50",
+      "2.00"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "上侧能力=(50-47)/(3*1)=1；下侧能力=(47-44)/(3*1)=1；Cpk 取较小值 1.00。",
+    "knowledgePoint": "Cp、Cpk、Pp、Ppk",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "msa-grr-001",
+    "type": "single",
+    "stem": "GRR 中的 Repeatability 指什么？",
+    "options": [
+      "不同评价人之间的差异",
+      "同一评价人用同一量具重复测量的变差",
+      "量具采购成本",
+      "客户规格变化"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "重复性是同一操作者、同一量具、同一零件重复测量的变差。",
+    "knowledgePoint": "MSA 与 GRR",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "msa-grr-002",
+    "type": "single",
+    "stem": "GRR 中的 Reproducibility 指什么？",
+    "options": [
+      "不同评价人之间造成的测量差异",
+      "同一人短时间重复测量差异",
+      "样本均值偏移",
+      "控制图中心线"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "再现性关注不同评价人之间的测量差异。",
+    "knowledgePoint": "MSA 与 GRR",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "msa-grr-003",
+    "type": "multiple",
+    "stem": "以下哪些属于 MSA 关注的内容？",
+    "options": [
+      "偏倚",
+      "线性",
+      "稳定性",
+      "项目财务收益"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "MSA 包含偏倚、线性、稳定性、重复性和再现性等；财务收益属于项目管理结果。",
+    "knowledgePoint": "MSA 与 GRR",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "msa-grr-004",
+    "type": "true_false",
+    "stem": "若 GRR 过高，通常应先改善测量系统，再用数据做过程能力分析。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "测量系统变差过大会影响过程数据可信度，应先处理测量问题。",
+    "knowledgePoint": "MSA 与 GRR",
+    "difficulty": "easy",
+    "stage": "Measure"
+  },
+  {
+    "id": "msa-grr-005",
+    "type": "single",
+    "stem": "以下哪项最可能降低 GRR 中的再现性问题？",
+    "options": [
+      "统一检验员测量方法并培训",
+      "增加客户投诉分类",
+      "扩大项目财务收益",
+      "删除所有异常数据"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "再现性与不同评价人之间差异有关，统一方法和培训有助于降低差异。",
+    "knowledgePoint": "MSA 与 GRR",
+    "difficulty": "medium",
+    "stage": "Measure"
+  },
+  {
+    "id": "fmea-001",
+    "type": "single",
+    "stem": "FMEA 的主要目的是什么？",
+    "options": [
+      "事后统计财务收益",
+      "识别并降低潜在失效风险",
+      "绘制控制图",
+      "计算 Cpk"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "FMEA 是预防性风险分析工具，用于识别失效模式及其影响、原因和控制。",
+    "knowledgePoint": "FMEA",
+    "difficulty": "easy",
+    "stage": "Improve"
+  },
+  {
+    "id": "fmea-002",
+    "type": "multiple",
+    "stem": "传统 RPN 通常由哪些评分相乘得到？",
+    "options": [
+      "严重度",
+      "发生度",
+      "探测度",
+      "控制限"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "传统 RPN = Severity × Occurrence × Detection。",
+    "knowledgePoint": "FMEA",
+    "difficulty": "easy",
+    "stage": "Improve"
+  },
+  {
+    "id": "fmea-003",
+    "type": "calculation",
+    "stem": "某失效模式 S=8，O=4，D=5，传统 RPN 为多少？",
+    "options": [
+      "17",
+      "80",
+      "160",
+      "200"
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "RPN=8×4×5=160。",
+    "knowledgePoint": "FMEA",
+    "difficulty": "easy",
+    "stage": "Improve"
+  },
+  {
+    "id": "fmea-004",
+    "type": "true_false",
+    "stem": "严重度很高的失效模式，即使 RPN 不是最高，也可能需要优先关注。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "高严重度可能涉及安全或法规风险，不能只机械按 RPN 排序。",
+    "knowledgePoint": "FMEA",
+    "difficulty": "medium",
+    "stage": "Improve"
+  },
+  {
+    "id": "fmea-005",
+    "type": "single",
+    "stem": "给装配工位增加漏装传感器，主要改善 FMEA 中哪个维度？",
+    "options": [
+      "严重度",
+      "探测度",
+      "客户名称",
+      "规格上限"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "漏装传感器提高发现失效的能力，主要改善探测度。",
+    "knowledgePoint": "FMEA",
+    "difficulty": "medium",
+    "stage": "Improve"
+  },
+  {
+    "id": "hypothesis-001",
+    "type": "single",
+    "stem": "假设检验中的 H0 通常表示什么？",
+    "options": [
+      "无差异或无效果的原假设",
+      "一定正确的结论",
+      "改善方案",
+      "客户规格"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "H0 通常表示无差异、无变化或无效果，是待检验的原假设。",
+    "knowledgePoint": "假设检验基础",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "hypothesis-002",
+    "type": "single",
+    "stem": "当 p 值小于显著性水平 alpha 时，通常应如何判断？",
+    "options": [
+      "拒绝 H0",
+      "接受 H0 永远为真",
+      "删除样本",
+      "不能做任何判断"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "p 值小于 alpha 表示样本数据在 H0 下较不寻常，通常拒绝 H0。",
+    "knowledgePoint": "假设检验基础",
+    "difficulty": "easy",
+    "stage": "Analyze"
+  },
+  {
+    "id": "hypothesis-003",
+    "type": "true_false",
+    "stem": "p 值是原假设为真的概率。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "p 值是在 H0 成立前提下，观察到当前或更极端数据的概率，不是 H0 为真的概率。",
+    "knowledgePoint": "假设检验基础",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  },
+  {
+    "id": "hypothesis-004",
+    "type": "multiple",
+    "stem": "选择假设检验方法时，通常需要考虑哪些因素？",
+    "options": [
+      "数据类型",
+      "样本是否独立",
+      "分布假设",
+      "办公室座位安排"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "检验方法取决于数据类型、样本设计、独立性、分布假设和研究问题。",
+    "knowledgePoint": "假设检验基础",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  },
+  {
+    "id": "hypothesis-005",
+    "type": "single",
+    "stem": "第一类错误指什么？",
+    "options": [
+      "错误拒绝真实的 H0",
+      "没有拒绝错误的 H0",
+      "计算 Cp 时公式写错",
+      "样本容量太大"
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "第一类错误是 H0 实际为真时却拒绝了 H0。",
+    "knowledgePoint": "假设检验基础",
+    "difficulty": "medium",
+    "stage": "Analyze"
+  }
+]

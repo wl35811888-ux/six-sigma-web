@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "dmaic-overview",
+    "title": "DMAIC 概述",
+    "stage": "Define",
+    "summary": "理解六西格码绿带项目的五阶段逻辑、阶段输出和常见考试判断点。",
+    "contentPath": "content/chapters/dmaic-overview.md",
+    "estimatedMinutes": 30,
+    "knowledgePoints": [
+      "DMAIC 概述"
+    ]
+  },
+  {
+    "slug": "voc-ctq",
+    "title": "VOC/CTQ",
+    "stage": "Define",
+    "summary": "把客户声音转化为可测量的关键质量特性，并用于项目目标设定。",
+    "contentPath": "content/chapters/voc-ctq.md",
+    "estimatedMinutes": 35,
+    "knowledgePoints": [
+      "VOC",
+      "CTQ"
+    ]
+  },
+  {
+    "slug": "sipoc",
+    "title": "SIPOC",
+    "stage": "Define",
+    "summary": "用供应商、输入、过程、输出和客户快速界定过程边界。",
+    "contentPath": "content/chapters/sipoc.md",
+    "estimatedMinutes": 30,
+    "knowledgePoints": [
+      "SIPOC"
+    ]
+  },
+  {
+    "slug": "pareto-chart",
+    "title": "Pareto 图",
+    "stage": "Analyze",
+    "summary": "使用 80/20 思维识别少数关键缺陷类别和改善优先级。",
+    "contentPath": "content/chapters/pareto-chart.md",
+    "estimatedMinutes": 30,
+    "knowledgePoints": [
+      "Pareto 图"
+    ]
+  },
+  {
+    "slug": "fishbone-diagram",
+    "title": "鱼骨图",
+    "stage": "Analyze",
+    "summary": "通过 6M 维度组织潜在原因，并形成可验证的根因假设。",
+    "contentPath": "content/chapters/fishbone-diagram.md",
+    "estimatedMinutes": 30,
+    "knowledgePoints": [
+      "鱼骨图",
+      "Root Cause"
+    ]
+  },
+  {
+    "slug": "control-chart-basics",
+    "title": "控制图基础",
+    "stage": "Control",
+    "summary": "区分普通原因与特殊原因，理解控制限、规格限和常见控制图类型。",
+    "contentPath": "content/chapters/control-chart-basics.md",
+    "estimatedMinutes": 40,
+    "knowledgePoints": [
+      "SPC",
+      "控制图基础"
+    ]
+  },
+  {
+    "slug": "capability-indices",
+    "title": "Cp、Cpk、Pp、Ppk",
+    "stage": "Measure",
+    "summary": "掌握短期和长期过程能力指标的含义、区别和基础计算。",
+    "contentPath": "content/chapters/capability-indices.md",
+    "estimatedMinutes": 45,
+    "knowledgePoints": [
+      "Cp、Cpk、Pp、Ppk",
+      "Cp、Cpk、Pp、Ppk",
+      "Cp、Cpk、Pp、Ppk"
+    ]
+  },
+  {
+    "slug": "msa-grr",
+    "title": "MSA 与 GRR",
+    "stage": "Measure",
+    "summary": "理解测量系统分析、重复性、再现性和量具适用性判断。",
+    "contentPath": "content/chapters/msa-grr.md",
+    "estimatedMinutes": 45,
+    "knowledgePoints": [
+      "MSA 与 GRR",
+      "MSA 与 GRR"
+    ]
+  },
+  {
+    "slug": "fmea",
+    "title": "FMEA",
+    "stage": "Improve",
+    "summary": "识别失效模式、影响、原因和控制措施，用风险优先级推动改善。",
+    "contentPath": "content/chapters/fmea.md",
+    "estimatedMinutes": 40,
+    "knowledgePoints": [
+      "FMEA",
+      "Risk Priority"
+    ]
+  },
+  {
+    "slug": "hypothesis-testing-basics",
+    "title": "假设检验基础",
+    "stage": "Analyze",
+    "summary": "理解原假设、备择假设、p 值、显著性水平和常见检验选择。",
+    "contentPath": "content/chapters/hypothesis-testing-basics.md",
+    "estimatedMinutes": 45,
+    "knowledgePoints": [
+      "假设检验基础",
+      "假设检验基础"
+    ]
+  }
+]

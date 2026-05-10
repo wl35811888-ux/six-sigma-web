@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 200 33% 98%;
+  --foreground: 205 34% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 205 34% 12%;
+  --primary: 194 86% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 43 91% 58%;
+  --secondary-foreground: 205 34% 12%;
+  --muted: 200 16% 92%;
+  --muted-foreground: 204 12% 42%;
+  --accent: 151 46% 36%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 70% 48%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 200 18% 84%;
+  --input: 200 18% 84%;
+  --ring: 194 86% 28%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.prose-quality h1 {
+  @apply mb-4 text-3xl font-semibold tracking-normal text-slate-950;
+}
+
+.prose-quality h2 {
+  @apply mb-3 mt-8 text-xl font-semibold tracking-normal text-slate-900;
+}
+
+.prose-quality h3 {
+  @apply mb-2 mt-6 text-lg font-semibold tracking-normal text-slate-900;
+}
+
+.prose-quality p {
+  @apply my-3 leading-7 text-slate-700;
+}
+
+.prose-quality ul,
+.prose-quality ol {
+  @apply my-4 list-disc space-y-2 pl-6 text-slate-700;
+}
+
+.prose-quality table {
+  @apply my-5 w-full border-collapse overflow-hidden rounded-md text-sm;
+}
+
+.prose-quality th {
+  @apply bg-slate-100 px-3 py-2 text-left font-semibold;
+}
+
+.prose-quality td {
+  @apply border-t px-3 py-2;
+}
+
+.prose-quality code {
+  @apply rounded bg-slate-100 px-1.5 py-0.5 text-sm text-slate-900;
+}
